@@ -1,0 +1,8 @@
+id=AER
+name=AER
+version=v1.1.1
+versionCode=10101
+webui=true
+author=xBaoSummer
+description=[待初始化] Android Emergency Rescue 四级全能应急救砖守护 | v1.1.1
+updateJson=https://raw.githubusercontent.com/xBaoSummer/AER/main/update.json
