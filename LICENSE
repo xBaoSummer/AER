@@ -1,18 +1,6 @@
-MIT License & Upstream Attribution
+MIT License
 
-========================================================================
-Part 1: AER (Android Emergency Rescue) Integration
-Copyright (c) 2026 xBao
-========================================================================
-
-AER integrates architectural components and rescue capabilities from:
-1. RescueX (v3.5.11) — Copyright (c) 2026 jiayuxuan123 (MIT License)
-2. 神仙自动救砖 (Automatic_brick_rescue v6) — Author: l奋斗的小青年 (原 Han|情非得已c)
-
-========================================================================
-Part 2: RescueX Upstream MIT License Notice
-Copyright (c) 2026 jiayuxuan123
-========================================================================
+Copyright (c) 2026 xBaoSummer
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -31,3 +19,21 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+==============================================================================
+Third-party notices
+==============================================================================
+
+AER (Android Emergency Rescue) incorporates components from the following
+third-party projects:
+
+1. RescueX v3.5.11
+   Copyright (c) 2026 jiayuxuan123
+   Licensed under the MIT License. The license text above applies to this
+   component in its entirety.
+
+2. 神仙自动救砖 (Automatic_brick_rescue v6)
+   Author: l奋斗的小青年 (formerly Han|情非得已c)
+   No explicit license was found for this component. All rights are reserved
+   by the original author. Redistribution or reuse of code derived from this
+   component may require the author's explicit permission.
